@@ -1,0 +1,13 @@
+{
+  "name": "vphone-linux",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "features": {
+    "ghcr.io/devcontainers/features/common-utils:2": {}
+  },
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y git",
+  "hostRequirements": {
+    "cpus": 4,
+    "memory": "16gb",
+    "storage": "128gb"
+  }
+}
