@@ -2,7 +2,10 @@
   "name": "vphone-linux",
   "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
   "features": {
-    "ghcr.io/devcontainers/features/common-utils:2": {}
+    "ghcr.io/devcontainers/features/common-utils:2": {},
+    "ghcr.io/devcontainers/features/sshd:1": {
+      "version": "latest"
+    }
   },
   "postCreateCommand": "sudo apt-get update && sudo apt-get install -y git",
   "hostRequirements": {
